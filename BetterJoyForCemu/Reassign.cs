@@ -54,15 +54,15 @@ namespace BetterJoyForCemu {
                 case Joycon.Button.PLUS: return "+（加号键）";
                 case Joycon.Button.CAPTURE: return "截图键";
                 case Joycon.Button.STICK: return "左摇杆按键（L3）";
-                case Joycon.Button.SHOULDER_1: return "L 肩键";
-                case Joycon.Button.SHOULDER_2: return "ZL 扳机键";
+                case Joycon.Button.SHOULDER_1: return "肩键（L/R）";
+                case Joycon.Button.SHOULDER_2: return "扳机键（ZL/ZR）";
                 case Joycon.Button.B: return "B 键";
                 case Joycon.Button.A: return "A 键";
                 case Joycon.Button.Y: return "Y 键";
                 case Joycon.Button.X: return "X 键";
                 case Joycon.Button.STICK2: return "右摇杆按键（R3）";
-                case Joycon.Button.SHOULDER2_1: return "R 肩键";
-                case Joycon.Button.SHOULDER2_2: return "ZR 扳机键";
+                case Joycon.Button.SHOULDER2_1: return "肩键（L/R）";
+                case Joycon.Button.SHOULDER2_2: return "扳机键（ZL/ZR）";
                 default: return Enum.GetName(typeof(Joycon.Button), value);
             }
         }
