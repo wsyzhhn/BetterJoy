@@ -83,7 +83,7 @@ namespace BetterJoyForCemu {
                         }
                     }
 
-                    form.AppendTextBox("已移除断开连接的手柄，可重新连接。\r\n");
+                    form.AppendTextBox("已移除断开连接的控制器，可重新连接。\r\n");
                 }
             }
 
@@ -155,13 +155,13 @@ namespace BetterJoyForCemu {
                             form.AppendTextBox("右 Joy-Con 已连接。\r\n"); break;
                         case product_pro:
                             isLeft = true;
-                            form.AppendTextBox("Pro 手柄已连接。\r\n"); break;
+                            form.AppendTextBox("Pro 控制器已连接。\r\n"); break;
                         case product_snes:
                             isLeft = true;
-                            form.AppendTextBox("SNES 手柄已连接。\r\n"); break;
+                            form.AppendTextBox("SNES 控制器已连接。\r\n"); break;
                         case product_n64:
                             isLeft = true;
-                            form.AppendTextBox("N64 手柄已连接。\r\n"); break;
+                            form.AppendTextBox("N64 控制器已连接。\r\n"); break;
                         default:
                             form.AppendTextBox("已跳过非 Joy-Con 任天堂输入设备。\r\n"); break;
                     }
@@ -183,7 +183,7 @@ namespace BetterJoyForCemu {
                             var response = (HttpWebResponse)request.GetResponse();
                             var responseString = new StreamReader(response.GetResponseStream()).ReadToEnd();
                         } catch {
-                            form.AppendTextBox("无法将手柄添加到屏蔽列表。\r\n");
+                            form.AppendTextBox("无法将控制器添加到屏蔽列表。\r\n");
                         }
                     }
                     // -------------------- //
