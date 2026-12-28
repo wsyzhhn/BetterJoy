@@ -70,53 +70,53 @@ namespace BetterJoyForCemu {
 
         private static string GetConfigDisplayName(string key) {
             switch (key) {
-                case "IP": return "运动服务器 IP";
-                case "Port": return "运动服务器端口";
-                case "MotionServer": return "启用运动服务器";
-                case "LowFreqRumble": return "HD 震动低频";
-                case "HighFreqRumble": return "HD 震动高频";
-                case "EnableRumble": return "启用震动";
-                case "EnableShakeInput": return "启用摇晃输入";
-                case "ShakeInputSensitivity": return "摇晃检测灵敏度";
-                case "ShakeInputDelay": return "摇晃检测间隔（毫秒）";
-                case "SwapAB": return "交换 A / B 按键";
-                case "SwapXY": return "交换 X / Y 按键";
-                case "AllowCalibration": return "允许陀螺仪校准";
-                case "N64Range": return "使用 N64 摇杆范围";
-                case "acc_sensiti": return "加速度计灵敏度参数";
-                case "gyr_sensiti": return "陀螺仪灵敏度参数";
-                case "stick_cal": return "左摇杆校准参数";
-                case "deadzone": return "左摇杆死区";
-                case "stick2_cal": return "右摇杆校准参数";
-                case "deadzone2": return "右摇杆死区";
-                case "StickScalingFactor": return "左摇杆缩放系数";
-                case "StickScalingFactor2": return "右摇杆缩放系数";
-                case "GyroAnalogSliders": return "陀螺仪控制模拟扳机";
-                case "GyroAnalogSensitivity": return "陀螺仪模拟扳机灵敏度";
-                case "PurgeAffectedDevices": return "退出时清理受影响设备";
-                case "PurgeWhitelist": return "启动时清理 HidGuardian 白名单";
-                case "UseHIDG": return "启用 HidGuardian";
-                case "HomeLEDOn": return "常亮 HOME 按键灯";
-                case "UseIncrementalLights": return "使用递增式玩家指示灯";
-                case "GyroToJoyOrMouse": return "陀螺仪映射到摇杆或鼠标";
-                case "UseFilteredIMU": return "使用滤波后的 IMU 数据";
-                case "AHRS_beta": return "AHRS 滤波系数";
-                case "GyroMouseSensitivityX": return "陀螺仪鼠标 X 轴灵敏度";
-                case "GyroMouseSensitivityY": return "陀螺仪鼠标 Y 轴灵敏度";
-                case "GyroStickSensitivityX": return "陀螺仪摇杆 X 轴灵敏度";
-                case "GyroStickSensitivityY": return "陀螺仪摇杆 Y 轴灵敏度";
-                case "GyroStickReduction": return "陀螺仪摇杆范围缩减";
-                case "GyroHoldToggle": return "陀螺仪按住 / 切换模式";
-                case "GyroMouseLeftHanded": return "陀螺仪鼠标左手模式";
-                case "DragToggle": return "鼠标拖动切换模式";
-                case "ShowAsXInput": return "模拟为 Xbox 360 手柄";
-                case "ShowAsDS4": return "模拟为 DualShock 4 手柄";
-                case "AutoPowerOff": return "退出程序时自动关闭手柄";
-                case "PowerOffInactivity": return "无操作后关机时间（分钟）";
-                case "HomeLongPowerOff": return "长按 HOME / 截图键关闭手柄";
-                case "ChangeOrientationDoubleClick": return "双击摇杆切换手柄方向";
-                case "DoNotRejoinJoycons": return "拆分后不自动重新合并 Joy-Con";
-                case "DebugType": return "调试信息类型";
+                case "IP": return Language.Get("T0013");
+                case "Port": return Language.Get("T0014");
+                case "MotionServer": return Language.Get("T0015");
+                case "LowFreqRumble": return Language.Get("T0016");
+                case "HighFreqRumble": return Language.Get("T0017");
+                case "EnableRumble": return Language.Get("T0018");
+                case "EnableShakeInput": return Language.Get("T0019");
+                case "ShakeInputSensitivity": return Language.Get("T0020");
+                case "ShakeInputDelay": return Language.Get("T0021");
+                case "SwapAB": return Language.Get("T0022");
+                case "SwapXY": return Language.Get("T0023");
+                case "AllowCalibration": return Language.Get("T0024");
+                case "N64Range": return Language.Get("T0025");
+                case "acc_sensiti": return Language.Get("T0026");
+                case "gyr_sensiti": return Language.Get("T0027");
+                case "stick_cal": return Language.Get("T0028");
+                case "deadzone": return Language.Get("T0029");
+                case "stick2_cal": return Language.Get("T0030");
+                case "deadzone2": return Language.Get("T0031");
+                case "StickScalingFactor": return Language.Get("T0032");
+                case "StickScalingFactor2": return Language.Get("T0033");
+                case "GyroAnalogSliders": return Language.Get("T0034");
+                case "GyroAnalogSensitivity": return Language.Get("T0035");
+                case "PurgeAffectedDevices": return Language.Get("T0036");
+                case "PurgeWhitelist": return Language.Get("T0037");
+                case "UseHIDG": return Language.Get("T0038");
+                case "HomeLEDOn": return Language.Get("T0039");
+                case "UseIncrementalLights": return Language.Get("T0040");
+                case "GyroToJoyOrMouse": return Language.Get("T0041");
+                case "UseFilteredIMU": return Language.Get("T0042");
+                case "AHRS_beta": return Language.Get("T0043");
+                case "GyroMouseSensitivityX": return Language.Get("T0044");
+                case "GyroMouseSensitivityY": return Language.Get("T0045");
+                case "GyroStickSensitivityX": return Language.Get("T0046");
+                case "GyroStickSensitivityY": return Language.Get("T0047");
+                case "GyroStickReduction": return Language.Get("T0048");
+                case "GyroHoldToggle": return Language.Get("T0049");
+                case "GyroMouseLeftHanded": return Language.Get("T0050");
+                case "DragToggle": return Language.Get("T0051");
+                case "ShowAsXInput": return Language.Get("T0052");
+                case "ShowAsDS4": return Language.Get("T0053");
+                case "AutoPowerOff": return Language.Get("T0054");
+                case "PowerOffInactivity": return Language.Get("T0055");
+                case "HomeLongPowerOff": return Language.Get("T0056");
+                case "ChangeOrientationDoubleClick": return Language.Get("T0057");
+                case "DoNotRejoinJoycons": return Language.Get("T0058");
+                case "DebugType": return Language.Get("T0059");
                 default: return key;
             }
         }
@@ -124,7 +124,7 @@ namespace BetterJoyForCemu {
         private void HideToTray() {
             this.WindowState = FormWindowState.Minimized;
             notifyIcon.Visible = true;
-            notifyIcon.BalloonTipText = "双击托盘图标可恢复主窗口！";
+            notifyIcon.BalloonTipText = Language.Get("T0001");
             notifyIcon.ShowBalloonTip(0);
             this.ShowInTaskbar = false;
             this.Hide();
@@ -300,7 +300,7 @@ namespace BetterJoyForCemu {
             try {
                 configFile.Save(ConfigurationSaveMode.Modified);
             } catch (ConfigurationErrorsException) {
-                AppendTextBox("写入程序设置失败。\r\n");
+                AppendTextBox(Language.Get("T0060"));
             }
 
             ConfigurationManager.AppSettings["AutoPowerOff"] = "false";  // Prevent joycons poweroff when applying settings
@@ -356,17 +356,17 @@ namespace BetterJoyForCemu {
                 configFile.Save(ConfigurationSaveMode.Modified);
                 ConfigurationManager.RefreshSection(configFile.AppSettings.SectionInformation.Name);
             } catch (ConfigurationErrorsException) {
-                AppendTextBox("写入程序设置失败\r\n");
+                AppendTextBox(Language.Get("T0061"));
                 Trace.WriteLine(String.Format("rw {0}, column {1}, {2}, {3}", coord.Row, coord.Column, sender.GetType(), KeyCtl));
             }
         }
         private void StartCalibrate(object sender, EventArgs e) {
             if (Program.mgr.j.Count == 0) {
-                this.console.Text = "请只连接一个 Pro 手柄后再进行校准。";
+                this.console.Text = Language.Get("T0062");
                 return;
             }
             if (Program.mgr.j.Count > 1) {
-                this.console.Text = "一次只能校准一个手柄，请先断开其他手柄。";
+                this.console.Text = Language.Get("T0063");
                 return;
             }
             this.AutoCalibrate.Enabled = false;
@@ -396,12 +396,12 @@ namespace BetterJoyForCemu {
 
         private void CountDown(object sender, EventArgs e) {
             if (this.count == 0) {
-                this.console.Text = "正在校准……";
+                this.console.Text = Language.Get("T0064");
                 countDown.Stop();
                 this.StartGetData();
             } else {
-                this.console.Text = "请将手柄平放，不要移动。\r\n";
-                this.console.Text += "将在 " + this.count + " 秒后开始校准。";
+                this.console.Text = Language.Get("T0065");
+                this.console.Text += Language.Get("T0066") + this.count + Language.Get("T0067");
                 this.count--;
             }
         }
@@ -427,7 +427,7 @@ namespace BetterJoyForCemu {
                 Arr[3] = (float)quickselect_median(this.xA, rnd.Next);
                 Arr[4] = (float)quickselect_median(this.yA, rnd.Next);
                 Arr[5] = (float)quickselect_median(this.zA, rnd.Next) - 4010; //Joycon.cs acc_sen 16384
-                this.console.Text += "校准完成！\r\n";
+                this.console.Text += Language.Get("T0068");
                 Config.SaveCaliData(this.caliData);
                 Program.mgr.j.First().getActiveData();
                 this.AutoCalibrate.Enabled = true;
