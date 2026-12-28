@@ -61,7 +61,7 @@ namespace BetterJoyForCemu {
             InitializeComponent();
             list_allControllers.HorizontalScrollbar = true; list_customControllers.HorizontalScrollbar = true;
 
-            chooseType.Items.AddRange(new String[] { "Pro 手柄", "左 Joy-Con", "右 Joy-Con" });
+            chooseType.Items.AddRange(new String[] { "Pro 控制器", "左 Joy-Con", "右 Joy-Con" });
 
             chooseType.FormattingEnabled = true;
             group_props.Controls.Add(chooseType);
