@@ -68,7 +68,7 @@
             // 
             // notifyIcon
             // 
-            this.notifyIcon.BalloonTipText = "双击托盘图标可恢复主窗口！";
+            this.notifyIcon.BalloonTipText = Language.Get("T0001");
             this.notifyIcon.BalloonTipTitle = "BetterJoy";
             this.notifyIcon.ContextMenuStrip = this.contextMenu;
             this.notifyIcon.Icon = ((System.Drawing.Icon)(resources.GetObject("notifyIcon.Icon")));
@@ -88,7 +88,7 @@
             // 
             this.exitToolStripMenuItem.Name = "exitToolStripMenuItem";
             this.exitToolStripMenuItem.Size = new System.Drawing.Size(93, 22);
-            this.exitToolStripMenuItem.Text = "退出";
+            this.exitToolStripMenuItem.Text = Language.Get("T0002");
             this.exitToolStripMenuItem.Click += new System.EventHandler(this.exitToolStripMenuItem_Click);
             // 
             // version_lbl
@@ -110,7 +110,7 @@
             this.passiveScanBox.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.passiveScanBox.Size = new System.Drawing.Size(91, 17);
             this.passiveScanBox.TabIndex = 4;
-            this.passiveScanBox.Text = "被动扫描";
+            this.passiveScanBox.Text = Language.Get("T0003");
             this.passiveScanBox.UseVisualStyleBackColor = true;
             this.passiveScanBox.CheckedChanged += new System.EventHandler(this.passiveScanBox_CheckedChanged);
             // 
@@ -129,7 +129,7 @@
             this.conCntrls.Size = new System.Drawing.Size(262, 100);
             this.conCntrls.TabIndex = 0;
             this.conCntrls.TabStop = false;
-            this.conCntrls.Text = "已连接的手柄";
+            this.conCntrls.Text = Language.Get("T0004");
             // 
             // loc4
             // 
@@ -137,7 +137,7 @@
             this.loc4.Name = "loc4";
             this.loc4.Size = new System.Drawing.Size(58, 20);
             this.loc4.TabIndex = 7;
-            this.loc4.Text = "定位";
+            this.loc4.Text = Language.Get("T0005");
             this.loc4.UseVisualStyleBackColor = true;
             // 
             // loc3
@@ -146,7 +146,7 @@
             this.loc3.Name = "loc3";
             this.loc3.Size = new System.Drawing.Size(58, 20);
             this.loc3.TabIndex = 6;
-            this.loc3.Text = "定位";
+            this.loc3.Text = Language.Get("T0005");
             this.loc3.UseVisualStyleBackColor = true;
             // 
             // loc2
@@ -155,7 +155,7 @@
             this.loc2.Name = "loc2";
             this.loc2.Size = new System.Drawing.Size(58, 20);
             this.loc2.TabIndex = 5;
-            this.loc2.Text = "定位";
+            this.loc2.Text = Language.Get("T0005");
             this.loc2.UseVisualStyleBackColor = true;
             // 
             // loc1
@@ -164,7 +164,7 @@
             this.loc1.Name = "loc1";
             this.loc1.Size = new System.Drawing.Size(58, 20);
             this.loc1.TabIndex = 4;
-            this.loc1.Text = "定位";
+            this.loc1.Text = Language.Get("T0005");
             this.loc1.UseVisualStyleBackColor = true;
             // 
             // con4
@@ -213,7 +213,7 @@
             this.con1.Size = new System.Drawing.Size(58, 59);
             this.con1.TabIndex = 0;
             this.con1.TabStop = false;
-            this.btnTip.SetToolTip(this.con1, "点击 Joy-Con 图标可合并或拆分手柄");
+            this.btnTip.SetToolTip(this.con1, Language.Get("T0006"));
             this.con1.UseVisualStyleBackColor = true;
             // 
             // foldLbl
@@ -225,7 +225,7 @@
             this.foldLbl.TabIndex = 12;
             this.foldLbl.Text = ">";
             this.foldLbl.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.btnTip.SetToolTip(this.foldLbl, "设置");
+            this.btnTip.SetToolTip(this.foldLbl, Language.Get("T0007"));
             this.foldLbl.Click += new System.EventHandler(this.foldLbl_Click);
             // 
             // startInTrayBox
@@ -236,7 +236,7 @@
             this.startInTrayBox.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.startInTrayBox.Size = new System.Drawing.Size(83, 17);
             this.startInTrayBox.TabIndex = 6;
-            this.startInTrayBox.Text = "启动到托盘";
+            this.startInTrayBox.Text = Language.Get("T0008");
             this.startInTrayBox.UseVisualStyleBackColor = true;
             this.startInTrayBox.CheckedChanged += new System.EventHandler(this.startInTrayBox_CheckedChanged);
             // 
@@ -246,7 +246,7 @@
             this.btn_open3rdP.Name = "btn_open3rdP";
             this.btn_open3rdP.Size = new System.Drawing.Size(86, 20);
             this.btn_open3rdP.TabIndex = 7;
-            this.btn_open3rdP.Text = "添加手柄";
+            this.btn_open3rdP.Text = Language.Get("T0009");
             this.btn_open3rdP.UseVisualStyleBackColor = true;
             this.btn_open3rdP.Click += new System.EventHandler(this.btn_open3rdP_Click);
             // 
@@ -260,7 +260,7 @@
             this.groupBox1.Size = new System.Drawing.Size(304, 242);
             this.groupBox1.TabIndex = 9;
             this.groupBox1.TabStop = false;
-            this.groupBox1.Text = "设置";
+            this.groupBox1.Text = Language.Get("T0007");
             // 
             // settingsTable
             // 
@@ -298,7 +298,7 @@
             this.settingsApply.Name = "settingsApply";
             this.settingsApply.Size = new System.Drawing.Size(61, 21);
             this.settingsApply.TabIndex = 10;
-            this.settingsApply.Text = "应用";
+            this.settingsApply.Text = Language.Get("T0010");
             this.settingsApply.UseVisualStyleBackColor = true;
             this.settingsApply.Click += new System.EventHandler(this.settingsApply_Click);
             // 
@@ -308,7 +308,7 @@
             this.AutoCalibrate.Name = "AutoCalibrate";
             this.AutoCalibrate.Size = new System.Drawing.Size(71, 20);
             this.AutoCalibrate.TabIndex = 8;
-            this.AutoCalibrate.Text = "校准";
+            this.AutoCalibrate.Text = Language.Get("T0011");
             this.AutoCalibrate.UseVisualStyleBackColor = true;
             this.AutoCalibrate.Click += new System.EventHandler(this.StartCalibrate);
             // 
@@ -318,7 +318,7 @@
             this.btn_reassign_open.Name = "btn_reassign_open";
             this.btn_reassign_open.Size = new System.Drawing.Size(75, 20);
             this.btn_reassign_open.TabIndex = 13;
-            this.btn_reassign_open.Text = "按键映射";
+            this.btn_reassign_open.Text = Language.Get("T0012");
             this.btn_reassign_open.UseVisualStyleBackColor = true;
             this.btn_reassign_open.Click += new System.EventHandler(this.btn_reassign_open_Click);
             // 
