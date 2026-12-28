@@ -31,7 +31,6 @@
             this.exitToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.version_lbl = new System.Windows.Forms.Label();
             this.passiveScanBox = new System.Windows.Forms.CheckBox();
-            this.donationLink = new System.Windows.Forms.LinkLabel();
             this.conCntrls = new System.Windows.Forms.GroupBox();
             this.loc4 = new System.Windows.Forms.Button();
             this.loc3 = new System.Windows.Forms.Button();
@@ -115,17 +114,6 @@
             this.passiveScanBox.UseVisualStyleBackColor = true;
             this.passiveScanBox.CheckedChanged += new System.EventHandler(this.passiveScanBox_CheckedChanged);
             // 
-            // donationLink
-            // 
-            this.donationLink.AutoSize = true;
-            this.donationLink.Location = new System.Drawing.Point(196, 239);
-            this.donationLink.Name = "donationLink";
-            this.donationLink.Size = new System.Drawing.Size(42, 13);
-            this.donationLink.TabIndex = 5;
-            this.donationLink.TabStop = true;
-            this.donationLink.Text = "赞助";
-            this.donationLink.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabel1_LinkClicked);
-            // 
             // conCntrls
             // 
             this.conCntrls.Controls.Add(this.loc4);
@@ -141,7 +129,7 @@
             this.conCntrls.Size = new System.Drawing.Size(262, 100);
             this.conCntrls.TabIndex = 0;
             this.conCntrls.TabStop = false;
-            this.conCntrls.Text = "已连接的手柄";
+            this.conCntrls.Text = "已连接的控制器";
             // 
             // loc4
             // 
@@ -225,7 +213,7 @@
             this.con1.Size = new System.Drawing.Size(58, 59);
             this.con1.TabIndex = 0;
             this.con1.TabStop = false;
-            this.btnTip.SetToolTip(this.con1, "点击 Joy-Con 图标可合并或拆分手柄");
+            this.btnTip.SetToolTip(this.con1, "点击 Joy-Con 图标可合并或拆分控制器");
             this.con1.UseVisualStyleBackColor = true;
             // 
             // foldLbl
@@ -258,7 +246,7 @@
             this.btn_open3rdP.Name = "btn_open3rdP";
             this.btn_open3rdP.Size = new System.Drawing.Size(86, 20);
             this.btn_open3rdP.TabIndex = 7;
-            this.btn_open3rdP.Text = "添加手柄";
+            this.btn_open3rdP.Text = "添加控制器";
             this.btn_open3rdP.UseVisualStyleBackColor = true;
             this.btn_open3rdP.Click += new System.EventHandler(this.btn_open3rdP_Click);
             // 
@@ -330,7 +318,7 @@
             this.btn_reassign_open.Name = "btn_reassign_open";
             this.btn_reassign_open.Size = new System.Drawing.Size(75, 20);
             this.btn_reassign_open.TabIndex = 13;
-            this.btn_reassign_open.Text = "按键映射";
+            this.btn_reassign_open.Text = "按键重映射";
             this.btn_reassign_open.UseVisualStyleBackColor = true;
             this.btn_reassign_open.Click += new System.EventHandler(this.btn_reassign_open_Click);
             // 
@@ -348,7 +336,6 @@
             this.Controls.Add(this.btn_open3rdP);
             this.Controls.Add(this.startInTrayBox);
             this.Controls.Add(this.conCntrls);
-            this.Controls.Add(this.donationLink);
             this.Controls.Add(this.passiveScanBox);
             this.Controls.Add(this.version_lbl);
             this.Controls.Add(this.console);
@@ -377,7 +364,6 @@
         private System.Windows.Forms.ContextMenuStrip contextMenu;
         private System.Windows.Forms.ToolStripMenuItem exitToolStripMenuItem;
         private System.Windows.Forms.CheckBox passiveScanBox;
-        private System.Windows.Forms.LinkLabel donationLink;
         private System.Windows.Forms.GroupBox conCntrls;
         private System.Windows.Forms.Button con1;
         private System.Windows.Forms.Button con4;
