@@ -114,7 +114,7 @@ namespace BetterJoyForCemu {
                 case "AutoPowerOff": return "退出程序时自动关闭控制器";
                 case "PowerOffInactivity": return "无操作后关机时间（分钟）";
                 case "HomeLongPowerOff": return "长按 HOME 键/截图键关闭控制器";
-                case "ChangeOrientationDoubleClick": return "双击摇杆切换手柄方向";
+                case "ChangeOrientationDoubleClick": return "双击摇杆切换控制器方向";
                 case "DoNotRejoinJoycons": return "拆分后不自动重新配对 Joy-Con";
                 case "DebugType": return "调试信息类型";
                 default: return key;
@@ -400,7 +400,7 @@ namespace BetterJoyForCemu {
                 countDown.Stop();
                 this.StartGetData();
             } else {
-                this.console.Text = "请将手柄平放，不要移动。\r\n";
+                this.console.Text = "请将控制器平放，不要移动。\r\n";
                 this.console.Text += "将在 " + this.count + " 秒后开始校准。";
                 this.count--;
             }
