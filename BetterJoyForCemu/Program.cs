@@ -83,7 +83,7 @@ namespace BetterJoyForCemu {
                         }
                     }
 
-                    form.AppendTextBox("Removed dropped controller. Can be reconnected.\r\n");
+                    form.AppendTextBox("已移除断开连接的手柄，可重新连接。\r\n");
                 }
             }
 
@@ -149,21 +149,21 @@ namespace BetterJoyForCemu {
                     switch (prod_id) {
                         case product_l:
                             isLeft = true;
-                            form.AppendTextBox("Left Joy-Con connected.\r\n"); break;
+                            form.AppendTextBox("左 Joy-Con 已连接。\r\n"); break;
                         case product_r:
                             isLeft = false;
-                            form.AppendTextBox("Right Joy-Con connected.\r\n"); break;
+                            form.AppendTextBox("右 Joy-Con 已连接。\r\n"); break;
                         case product_pro:
                             isLeft = true;
-                            form.AppendTextBox("Pro controller connected.\r\n"); break;
+                            form.AppendTextBox("Pro 手柄已连接。\r\n"); break;
                         case product_snes:
                             isLeft = true;
-                            form.AppendTextBox("SNES controller connected.\r\n"); break;
+                            form.AppendTextBox("SNES 手柄已连接。\r\n"); break;
                         case product_n64:
                             isLeft = true;
-                            form.AppendTextBox("N64 controller connected.\r\n"); break;
+                            form.AppendTextBox("N64 手柄已连接。\r\n"); break;
                         default:
-                            form.AppendTextBox("Non Joy-Con Nintendo input device skipped.\r\n"); break;
+                            form.AppendTextBox("已跳过非 Joy-Con 任天堂输入设备。\r\n"); break;
                     }
 
                     // Add controller to block-list for HidGuardian
@@ -183,7 +183,7 @@ namespace BetterJoyForCemu {
                             var response = (HttpWebResponse)request.GetResponse();
                             var responseString = new StreamReader(response.GetResponseStream()).ReadToEnd();
                         } catch {
-                            form.AppendTextBox("Unable to add controller to block-list.\r\n");
+                            form.AppendTextBox("无法将手柄添加到屏蔽列表。\r\n");
                         }
                     }
                     // -------------------- //
@@ -192,7 +192,7 @@ namespace BetterJoyForCemu {
                     try {
                         HIDapi.hid_set_nonblocking(handle, 1);
                     } catch {
-                        form.AppendTextBox("Unable to open path to device - are you using the correct (64 vs 32-bit) version for your PC?\r\n");
+                        form.AppendTextBox("无法打开设备路径，请确认使用的程序版本与系统架构匹配（64 位或 32 位）。\r\n");
                         break;
                     }
 
@@ -373,21 +373,21 @@ namespace BetterJoyForCemu {
             pid = Process.GetCurrentProcess().Id.ToString(); // get current process id for HidCerberus.Srv
 
             if (useHIDG) {
-                form.console.AppendText("HidGuardian is enabled.\r\n");
+                form.console.AppendText("HidGuardian 已启用。\r\n");
                 try {
                     var HidCerberusService = new ServiceController("HidCerberus Service");
                     if (HidCerberusService.Status == ServiceControllerStatus.Stopped) {
-                        form.console.AppendText("HidGuardian was stopped. Starting...\r\n");
+                        form.console.AppendText("HidGuardian 已停止，正在启动……\r\n");
 
                         try {
                             HidCerberusService.Start();
                         } catch (Exception e) {
-                            form.console.AppendText("Unable to start HidGuardian - everything should work fine without it, but if you need it, run the app again as an admin.\r\n");
+                            form.console.AppendText("无法启动 HidGuardian。不使用它通常也能正常运行；如确实需要，请以管理员身份重新运行本程序。\r\n");
                             useHIDG = false;
                         }
                     }
                 } catch (Exception e) {
-                    form.console.AppendText("Unable to start HidGuardian - everything should work fine without it, but if you need it, install it properly as admin.\r\n");
+                    form.console.AppendText("无法启动 HidGuardian。不使用它通常也能正常运行；如确实需要，请以管理员身份正确安装后再试。\r\n");
                     useHIDG = false;
                 }
 
@@ -396,7 +396,7 @@ namespace BetterJoyForCemu {
                     try {
                         response = (HttpWebResponse)WebRequest.Create(@"http://localhost:26762/api/v1/hidguardian/whitelist/purge/").GetResponse(); // remove all programs allowed to see controller
                     } catch (Exception e) {
-                        form.console.AppendText("Unable to purge whitelist.\r\n");
+                        form.console.AppendText("无法清理白名单。\r\n");
                         useHIDG = false;
                     }
                 }
@@ -404,7 +404,7 @@ namespace BetterJoyForCemu {
                 try {
                     response = (HttpWebResponse)WebRequest.Create(@"http://localhost:26762/api/v1/hidguardian/whitelist/add/" + pid).GetResponse(); // add BetterJoyForCemu to allowed processes 
                 } catch (Exception e) {
-                    form.console.AppendText("Unable to add program to whitelist.\r\n");
+                    form.console.AppendText("无法将程序添加到白名单。\r\n");
                     useHIDG = false;
                 }
             }
@@ -413,7 +413,7 @@ namespace BetterJoyForCemu {
                 try {
                     emClient = new ViGEmClient(); // Manages emulated XInput
                 } catch (Nefarius.ViGEm.Client.Exceptions.VigemBusNotFoundException) {
-                    form.console.AppendText("Could not start VigemBus. Make sure drivers are installed correctly.\r\n");
+                    form.console.AppendText("无法启动 ViGEmBus，请检查驱动是否已正确安装。\r\n");
                 }
             }
 
@@ -447,7 +447,7 @@ namespace BetterJoyForCemu {
             mouse = WindowsInput.Capture.Global.MouseAsync();
             mouse.MouseEvent += Mouse_MouseEvent;
 
-            form.console.AppendText("All systems go\r\n");
+            form.console.AppendText("所有系统已就绪\r\n");
         }
 
         private static void Mouse_MouseEvent(object sender, WindowsInput.Events.Sources.EventSourceEventArgs<WindowsInput.Events.Sources.MouseEvent> e) {
@@ -501,7 +501,7 @@ namespace BetterJoyForCemu {
                 try {
                     HttpWebResponse response = (HttpWebResponse)WebRequest.Create(@"http://localhost:26762/api/v1/hidguardian/whitelist/remove/" + pid).GetResponse();
                 } catch (Exception e) {
-                    form.console.AppendText("Unable to remove program from whitelist.\r\n");
+                    form.console.AppendText("无法将程序从白名单中移除。\r\n");
                 }
             }
 
@@ -527,7 +527,7 @@ namespace BetterJoyForCemu {
 
             using (Mutex mutex = new Mutex(false, "Global\\" + appGuid)) {
                 if (!mutex.WaitOne(0, false)) {
-                    MessageBox.Show("Instance already running.", "BetterJoy");
+                    MessageBox.Show("程序已经在运行中。", "BetterJoy");
                     return;
                 }
 

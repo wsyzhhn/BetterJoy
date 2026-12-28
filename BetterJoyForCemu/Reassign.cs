@@ -22,7 +22,7 @@ namespace BetterJoyForCemu {
             InitializeComponent();
 
             foreach (int i in Enum.GetValues(typeof(Joycon.Button))) {
-                ToolStripMenuItem temp = new ToolStripMenuItem(Enum.GetName(typeof(Joycon.Button), i));
+                ToolStripMenuItem temp = new ToolStripMenuItem(GetJoyconButtonDisplayName(i));
                 temp.Tag = i;
                 menu_joy_buttons.Items.Add(temp);
             }
@@ -33,10 +33,37 @@ namespace BetterJoyForCemu {
                 c.Tag = c.Name.Substring(4);
                 GetPrettyName(c);
 
-                tip_reassign.SetToolTip(c, "Left-click to detect input.\r\nMiddle-click to clear to default.\r\nRight-click to see more options.");
+                tip_reassign.SetToolTip(c, "左键：按下后检测输入。\r\n中键：恢复默认设置。\r\n右键：显示更多选项。");
                 c.MouseDown += Remap;
                 c.Menu = menu_joy_buttons;
                 c.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            }
+        }
+
+
+        private static string GetJoyconButtonDisplayName(int value) {
+            switch ((Joycon.Button)value) {
+                case Joycon.Button.DPAD_DOWN: return "方向键下";
+                case Joycon.Button.DPAD_RIGHT: return "方向键右";
+                case Joycon.Button.DPAD_LEFT: return "方向键左";
+                case Joycon.Button.DPAD_UP: return "方向键上";
+                case Joycon.Button.SL: return "SL 键";
+                case Joycon.Button.SR: return "SR 键";
+                case Joycon.Button.MINUS: return "减号键";
+                case Joycon.Button.HOME: return "主页键";
+                case Joycon.Button.PLUS: return "加号键";
+                case Joycon.Button.CAPTURE: return "截图键";
+                case Joycon.Button.STICK: return "左摇杆按键";
+                case Joycon.Button.SHOULDER_1: return "肩键 1";
+                case Joycon.Button.SHOULDER_2: return "肩键 2";
+                case Joycon.Button.B: return "B 键";
+                case Joycon.Button.A: return "A 键";
+                case Joycon.Button.Y: return "Y 键";
+                case Joycon.Button.X: return "X 键";
+                case Joycon.Button.STICK2: return "右摇杆按键";
+                case Joycon.Button.SHOULDER2_1: return "肩键 3";
+                case Joycon.Button.SHOULDER2_2: return "肩键 4";
+                default: return Enum.GetName(typeof(Joycon.Button), value);
             }
         }
 
@@ -109,13 +136,17 @@ namespace BetterJoyForCemu {
             switch (val = Config.Value((string)c.Tag)) {
                 case "0":
                     if (c == btn_home)
-                        c.Text = "Guide";
+                        c.Text = "引导键";
                     else
                         c.Text = "";
                     break;
                 default:
-                    Type t = val.StartsWith("joy_") ? typeof(Joycon.Button) : (val.StartsWith("key_") ? typeof(WindowsInput.Events.KeyCode) : typeof(WindowsInput.Events.ButtonCode));
-                    c.Text = Enum.GetName(t, Int32.Parse(val.Substring(4)));
+                    if (val.StartsWith("joy_")) {
+                        c.Text = GetJoyconButtonDisplayName(Int32.Parse(val.Substring(4)));
+                    } else {
+                        Type t = val.StartsWith("key_") ? typeof(WindowsInput.Events.KeyCode) : typeof(WindowsInput.Events.ButtonCode);
+                        c.Text = Enum.GetName(t, Int32.Parse(val.Substring(4)));
+                    }
                     break;
             }
         }
