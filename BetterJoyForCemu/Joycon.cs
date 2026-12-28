@@ -385,7 +385,7 @@ namespace BetterJoyForCemu {
             // Connect
             if (isUSB) {
                 a = Enumerable.Repeat((byte)0, 64).ToArray();
-                form.AppendTextBox("Using USB.\r\n");
+                form.AppendTextBox(Language.Get("T0118"));
 
                 a[0] = 0x80;
                 a[1] = 0x1;
@@ -393,7 +393,7 @@ namespace BetterJoyForCemu {
                 HIDapi.hid_read_timeout(handle, a, new UIntPtr(64), 100);
 
                 if (a[0] != 0x81) { // can occur when USB connection isn't closed properly
-                    form.AppendTextBox("Resetting USB connection.\r\n");
+                    form.AppendTextBox(Language.Get("T0119"));
                     Subcommand(0x06, new byte[] { 0x01 }, 1);
                     throw new Exception("reset_usb");
                 }
@@ -600,7 +600,7 @@ namespace BetterJoyForCemu {
 
 
                 if (ts_en == raw_buf[1] && !(isSnes || is64)) {
-                    form.AppendTextBox("Duplicate timestamp enqueued.\r\n");
+                    form.AppendTextBox(Language.Get("T0120"));
                     DebugPrint(string.Format("Duplicate timestamp enqueued. TS: {0:X2}", ts_en), DebugType.THREADING);
                 }
                 ts_en = raw_buf[1];
@@ -880,7 +880,7 @@ namespace BetterJoyForCemu {
                     attempts = 0;
                 } else if (attempts > 240) {
                     state = state_.DROPPED;
-                    form.AppendTextBox("Dropped.\r\n");
+                    form.AppendTextBox(Language.Get("T0121"));
 
                     DebugPrint("Connection lost. Is the Joy-Con connected?", DebugType.ALL);
                     break;
@@ -1114,9 +1114,9 @@ namespace BetterJoyForCemu {
                 PollThreadObj.IsBackground = true;
                 PollThreadObj.Start();
 
-                form.AppendTextBox("Starting poll thread.\r\n");
+                form.AppendTextBox(Language.Get("T0122"));
             } else {
-                form.AppendTextBox("Poll cannot start.\r\n");
+                form.AppendTextBox(Language.Get("T0123"));
             }
         }
 
@@ -1212,13 +1212,13 @@ namespace BetterJoyForCemu {
             bool found = false;
             for (int i = 0; i < 9; ++i) {
                 if (buf_[i] != 0xff) {
-                    form.AppendTextBox("Using user stick calibration data.\r\n");
+                    form.AppendTextBox(Language.Get("T0124"));
                     found = true;
                     break;
                 }
             }
             if (!found) {
-                form.AppendTextBox("Using factory stick calibration data.\r\n");
+                form.AppendTextBox(Language.Get("T0125"));
                 buf_ = ReadSPI(0x60, (isLeft ? (byte)0x3d : (byte)0x46), 9); // get user calibration data if possible
             }
             stick_cal[isLeft ? 0 : 2] = (UInt16)((buf_[1] << 8) & 0xF00 | buf_[0]); // X Axis Max above center
@@ -1235,13 +1235,13 @@ namespace BetterJoyForCemu {
                 found = false;
                 for (int i = 0; i < 9; ++i) {
                     if (buf_[i] != 0xff) {
-                        form.AppendTextBox("Using user stick calibration data.\r\n");
+                        form.AppendTextBox(Language.Get("T0124"));
                         found = true;
                         break;
                     }
                 }
                 if (!found) {
-                    form.AppendTextBox("Using factory stick calibration data.\r\n");
+                    form.AppendTextBox(Language.Get("T0125"));
                     buf_ = ReadSPI(0x60, (!isLeft ? (byte)0x3d : (byte)0x46), 9); // get user calibration data if possible
                 }
                 stick2_cal[!isLeft ? 0 : 2] = (UInt16)((buf_[1] << 8) & 0xF00 | buf_[0]); // X Axis Max above center
