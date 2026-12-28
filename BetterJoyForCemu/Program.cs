@@ -83,7 +83,7 @@ namespace BetterJoyForCemu {
                         }
                     }
 
-                    form.AppendTextBox("已移除断开连接的手柄，可重新连接。\r\n");
+                    form.AppendTextBox(Language.Get("T0108"));
                 }
             }
 
@@ -149,21 +149,21 @@ namespace BetterJoyForCemu {
                     switch (prod_id) {
                         case product_l:
                             isLeft = true;
-                            form.AppendTextBox("左 Joy-Con 已连接。\r\n"); break;
+                            form.AppendTextBox(Language.Get("T0109")); break;
                         case product_r:
                             isLeft = false;
-                            form.AppendTextBox("右 Joy-Con 已连接。\r\n"); break;
+                            form.AppendTextBox(Language.Get("T0110")); break;
                         case product_pro:
                             isLeft = true;
-                            form.AppendTextBox("Pro 手柄已连接。\r\n"); break;
+                            form.AppendTextBox(Language.Get("T0111")); break;
                         case product_snes:
                             isLeft = true;
-                            form.AppendTextBox("SNES 手柄已连接。\r\n"); break;
+                            form.AppendTextBox(Language.Get("T0112")); break;
                         case product_n64:
                             isLeft = true;
-                            form.AppendTextBox("N64 手柄已连接。\r\n"); break;
+                            form.AppendTextBox(Language.Get("T0113")); break;
                         default:
-                            form.AppendTextBox("已跳过非 Joy-Con 任天堂输入设备。\r\n"); break;
+                            form.AppendTextBox(Language.Get("T0114")); break;
                     }
 
                     // Add controller to block-list for HidGuardian
