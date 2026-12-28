@@ -1,0 +1,56 @@
+name: Build BetterJoy (Windows x64)
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - chinese-ui
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Set up MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Set up NuGet
+        uses: NuGet/setup-nuget@v2
+
+      - name: Restore NuGet packages
+        run: nuget restore BetterJoy.sln
+
+      - name: Build Release x64
+        run: msbuild BetterJoy.sln /m /t:Rebuild /p:Configuration=Release /p:Platform=x64 /p:RestorePackages=false
+
+      - name: Verify build output
+        shell: pwsh
+        run: |
+          $output = "BetterJoyForCemu/bin/x64/Release"
+          if (!(Test-Path "$output/BetterJoyForCemu.exe")) {
+            throw "Build output not found: $output/BetterJoyForCemu.exe"
+          }
+          if (!(Test-Path "$output/zh-CN.json")) {
+            throw "Translation file was not copied to the output directory."
+          }
+          Get-ChildItem $output -Recurse | Select-Object FullName, Length
+
+      - name: Package build
+        shell: pwsh
+        run: |
+          Compress-Archive -Path "BetterJoyForCemu/bin/x64/Release/*" -DestinationPath "BetterJoy-chinese-ui-win-x64.zip" -Force
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BetterJoy-chinese-ui-win-x64
+          path: BetterJoy-chinese-ui-win-x64.zip
+          if-no-files-found: error
+          retention-days: 14
