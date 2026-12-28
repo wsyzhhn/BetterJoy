@@ -129,7 +129,7 @@
             this.conCntrls.Size = new System.Drawing.Size(262, 100);
             this.conCntrls.TabIndex = 0;
             this.conCntrls.TabStop = false;
-            this.conCntrls.Text = "已连接的控制器";
+            this.conCntrls.Text = "已连接的手柄";
             // 
             // loc4
             // 
@@ -213,7 +213,7 @@
             this.con1.Size = new System.Drawing.Size(58, 59);
             this.con1.TabIndex = 0;
             this.con1.TabStop = false;
-            this.btnTip.SetToolTip(this.con1, "点击 Joy-Con 图标可合并或拆分控制器");
+            this.btnTip.SetToolTip(this.con1, "点击 Joy-Con 图标可合并或拆分手柄");
             this.con1.UseVisualStyleBackColor = true;
             // 
             // foldLbl
@@ -246,7 +246,7 @@
             this.btn_open3rdP.Name = "btn_open3rdP";
             this.btn_open3rdP.Size = new System.Drawing.Size(86, 20);
             this.btn_open3rdP.TabIndex = 7;
-            this.btn_open3rdP.Text = "添加控制器";
+            this.btn_open3rdP.Text = "添加手柄";
             this.btn_open3rdP.UseVisualStyleBackColor = true;
             this.btn_open3rdP.Click += new System.EventHandler(this.btn_open3rdP_Click);
             // 
@@ -318,7 +318,7 @@
             this.btn_reassign_open.Name = "btn_reassign_open";
             this.btn_reassign_open.Size = new System.Drawing.Size(75, 20);
             this.btn_reassign_open.TabIndex = 13;
-            this.btn_reassign_open.Text = "按键重映射";
+            this.btn_reassign_open.Text = "按键映射";
             this.btn_reassign_open.UseVisualStyleBackColor = true;
             this.btn_reassign_open.Click += new System.EventHandler(this.btn_reassign_open_Click);
             // 
