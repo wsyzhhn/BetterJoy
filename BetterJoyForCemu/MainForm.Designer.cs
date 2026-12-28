@@ -126,7 +126,7 @@
             this.conCntrls.Controls.Add(this.con1);
             this.conCntrls.Location = new System.Drawing.Point(12, 12);
             this.conCntrls.Name = "conCntrls";
-            this.conCntrls.Size = new System.Drawing.Size(262, 100);
+            this.conCntrls.Size = new System.Drawing.Size(262, 105);
             this.conCntrls.TabIndex = 0;
             this.conCntrls.TabStop = false;
             this.conCntrls.Text = Language.Get("T0004");
@@ -135,7 +135,7 @@
             // 
             this.loc4.Location = new System.Drawing.Point(198, 80);
             this.loc4.Name = "loc4";
-            this.loc4.Size = new System.Drawing.Size(58, 20);
+            this.loc4.Size = new System.Drawing.Size(58, 25);
             this.loc4.TabIndex = 7;
             this.loc4.Text = Language.Get("T0005");
             this.loc4.UseVisualStyleBackColor = true;
@@ -144,7 +144,7 @@
             // 
             this.loc3.Location = new System.Drawing.Point(134, 80);
             this.loc3.Name = "loc3";
-            this.loc3.Size = new System.Drawing.Size(58, 20);
+            this.loc3.Size = new System.Drawing.Size(58, 25);
             this.loc3.TabIndex = 6;
             this.loc3.Text = Language.Get("T0005");
             this.loc3.UseVisualStyleBackColor = true;
@@ -153,7 +153,7 @@
             // 
             this.loc2.Location = new System.Drawing.Point(70, 80);
             this.loc2.Name = "loc2";
-            this.loc2.Size = new System.Drawing.Size(58, 20);
+            this.loc2.Size = new System.Drawing.Size(58, 25);
             this.loc2.TabIndex = 5;
             this.loc2.Text = Language.Get("T0005");
             this.loc2.UseVisualStyleBackColor = true;
@@ -162,7 +162,7 @@
             // 
             this.loc1.Location = new System.Drawing.Point(6, 80);
             this.loc1.Name = "loc1";
-            this.loc1.Size = new System.Drawing.Size(58, 20);
+            this.loc1.Size = new System.Drawing.Size(58, 25);
             this.loc1.TabIndex = 4;
             this.loc1.Text = Language.Get("T0005");
             this.loc1.UseVisualStyleBackColor = true;
@@ -244,7 +244,7 @@
             // 
             this.btn_open3rdP.Location = new System.Drawing.Point(93, 112);
             this.btn_open3rdP.Name = "btn_open3rdP";
-            this.btn_open3rdP.Size = new System.Drawing.Size(86, 20);
+            this.btn_open3rdP.Size = new System.Drawing.Size(86, 25);
             this.btn_open3rdP.TabIndex = 7;
             this.btn_open3rdP.Text = Language.Get("T0009");
             this.btn_open3rdP.UseVisualStyleBackColor = true;
@@ -293,10 +293,10 @@
             // 
             this.settingsApply.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.settingsApply.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.settingsApply.Location = new System.Drawing.Point(246, 252);
+            this.settingsApply.Location = new System.Drawing.Point(246, 247);
             this.settingsApply.Margin = new System.Windows.Forms.Padding(2);
             this.settingsApply.Name = "settingsApply";
-            this.settingsApply.Size = new System.Drawing.Size(61, 21);
+            this.settingsApply.Size = new System.Drawing.Size(61, 26);
             this.settingsApply.TabIndex = 10;
             this.settingsApply.Text = Language.Get("T0010");
             this.settingsApply.UseVisualStyleBackColor = true;
@@ -306,7 +306,7 @@
             // 
             this.AutoCalibrate.Location = new System.Drawing.Point(203, 112);
             this.AutoCalibrate.Name = "AutoCalibrate";
-            this.AutoCalibrate.Size = new System.Drawing.Size(71, 20);
+            this.AutoCalibrate.Size = new System.Drawing.Size(71, 25);
             this.AutoCalibrate.TabIndex = 8;
             this.AutoCalibrate.Text = Language.Get("T0011");
             this.AutoCalibrate.UseVisualStyleBackColor = true;
@@ -316,7 +316,7 @@
             // 
             this.btn_reassign_open.Location = new System.Drawing.Point(12, 112);
             this.btn_reassign_open.Name = "btn_reassign_open";
-            this.btn_reassign_open.Size = new System.Drawing.Size(75, 20);
+            this.btn_reassign_open.Size = new System.Drawing.Size(75, 25);
             this.btn_reassign_open.TabIndex = 13;
             this.btn_reassign_open.Text = Language.Get("T0012");
             this.btn_reassign_open.UseVisualStyleBackColor = true;
