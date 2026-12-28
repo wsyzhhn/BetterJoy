@@ -279,7 +279,7 @@ namespace BetterJoyForCemu {
 
         public void Start(IPAddress ip, int port = 26760) {
             if (!Boolean.Parse(ConfigurationManager.AppSettings["MotionServer"])) {
-                form.console.AppendText("运动服务器已关闭。\r\n");
+                form.console.AppendText(Language.Get("T0115"));
                 return;
             }
 
@@ -296,7 +296,7 @@ namespace BetterJoyForCemu {
                 udpSock.Close();
                 udpSock = null;
 
-                form.console.AppendText("无法启动服务器。请确保程序只运行了一个实例，并关闭其他 CemuHook 应用程序。\r\n");
+                form.console.AppendText(Language.Get("T0116"));
                 return;
             }
 
@@ -305,7 +305,7 @@ namespace BetterJoyForCemu {
             serverId = BitConverter.ToUInt32(randomBuf, 0);
 
             running = true;
-            form.console.AppendText(String.Format("正在 {0}:{1} 启动服务器\r\n", ip.ToString(), port));
+            form.console.AppendText(String.Format(Language.Get("T0117"), ip.ToString(), port));
             StartReceive();
         }
 
