@@ -94,7 +94,7 @@
             // version_lbl
             // 
             this.version_lbl.AutoSize = true;
-            this.version_lbl.Location = new System.Drawing.Point(246, 261);
+            this.version_lbl.Location = new System.Drawing.Point(246, 256);
             this.version_lbl.Name = "version_lbl";
             this.version_lbl.Size = new System.Drawing.Size(28, 13);
             this.version_lbl.TabIndex = 2;
@@ -105,7 +105,7 @@
             this.passiveScanBox.AutoSize = true;
             this.passiveScanBox.Checked = true;
             this.passiveScanBox.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.passiveScanBox.Location = new System.Drawing.Point(12, 257);
+            this.passiveScanBox.Location = new System.Drawing.Point(12, 252);
             this.passiveScanBox.Name = "passiveScanBox";
             this.passiveScanBox.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.passiveScanBox.Size = new System.Drawing.Size(91, 17);
@@ -231,7 +231,7 @@
             // startInTrayBox
             // 
             this.startInTrayBox.AutoSize = true;
-            this.startInTrayBox.Location = new System.Drawing.Point(107, 257);
+            this.startInTrayBox.Location = new System.Drawing.Point(107, 252);
             this.startInTrayBox.Name = "startInTrayBox";
             this.startInTrayBox.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.startInTrayBox.Size = new System.Drawing.Size(83, 17);
