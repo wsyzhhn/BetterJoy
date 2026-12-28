@@ -119,7 +119,7 @@ namespace BetterJoyForCemu {
             this.lbl_capture.Name = "lbl_capture";
             this.lbl_capture.Size = new System.Drawing.Size(44, 13);
             this.lbl_capture.TabIndex = 2;
-            this.lbl_capture.Text = "截图键";
+            this.lbl_capture.Text = Language.Get("T0069");
             this.lbl_capture.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // lbl_home
@@ -129,7 +129,7 @@ namespace BetterJoyForCemu {
             this.lbl_home.Name = "lbl_home";
             this.lbl_home.Size = new System.Drawing.Size(35, 13);
             this.lbl_home.TabIndex = 4;
-            this.lbl_home.Text = "主页键";
+            this.lbl_home.Text = Language.Get("T0070");
             this.lbl_home.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // btn_home
@@ -147,7 +147,7 @@ namespace BetterJoyForCemu {
             this.lbl_sl_l.Name = "lbl_sl_l";
             this.lbl_sl_l.Size = new System.Drawing.Size(78, 13);
             this.lbl_sl_l.TabIndex = 6;
-            this.lbl_sl_l.Text = "左侧 SL 键";
+            this.lbl_sl_l.Text = Language.Get("T0071");
             this.lbl_sl_l.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // btn_sl_l
@@ -165,7 +165,7 @@ namespace BetterJoyForCemu {
             this.lbl_sr_l.Name = "lbl_sr_l";
             this.lbl_sr_l.Size = new System.Drawing.Size(80, 13);
             this.lbl_sr_l.TabIndex = 8;
-            this.lbl_sr_l.Text = "左侧 SR 键";
+            this.lbl_sr_l.Text = Language.Get("T0072");
             this.lbl_sr_l.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // btn_sr_l
@@ -183,7 +183,7 @@ namespace BetterJoyForCemu {
             this.lbl_sl_r.Name = "lbl_sl_r";
             this.lbl_sl_r.Size = new System.Drawing.Size(85, 13);
             this.lbl_sl_r.TabIndex = 10;
-            this.lbl_sl_r.Text = "右侧 SL 键";
+            this.lbl_sl_r.Text = Language.Get("T0073");
             this.lbl_sl_r.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // btn_sl_r
@@ -201,7 +201,7 @@ namespace BetterJoyForCemu {
             this.lbl_sr_r.Name = "lbl_sr_r";
             this.lbl_sr_r.Size = new System.Drawing.Size(87, 13);
             this.lbl_sr_r.TabIndex = 12;
-            this.lbl_sr_r.Text = "右侧 SR 键";
+            this.lbl_sr_r.Text = Language.Get("T0074");
             this.lbl_sr_r.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // btn_sr_r
@@ -218,7 +218,7 @@ namespace BetterJoyForCemu {
             this.btn_close.Name = "btn_close";
             this.btn_close.Size = new System.Drawing.Size(75, 23);
             this.btn_close.TabIndex = 13;
-            this.btn_close.Text = "关闭";
+            this.btn_close.Text = Language.Get("T0075");
             this.btn_close.UseVisualStyleBackColor = true;
             this.btn_close.Click += new System.EventHandler(this.btn_close_Click);
             // 
@@ -228,7 +228,7 @@ namespace BetterJoyForCemu {
             this.btn_apply.Name = "btn_apply";
             this.btn_apply.Size = new System.Drawing.Size(75, 23);
             this.btn_apply.TabIndex = 14;
-            this.btn_apply.Text = "应用";
+            this.btn_apply.Text = Language.Get("T0010");
             this.btn_apply.UseVisualStyleBackColor = true;
             this.btn_apply.Click += new System.EventHandler(this.btn_apply_Click);
             // 
@@ -239,7 +239,7 @@ namespace BetterJoyForCemu {
             this.lbl_reset_mouse.Name = "lbl_reset_mouse";
             this.lbl_reset_mouse.Size = new System.Drawing.Size(80, 13);
             this.lbl_reset_mouse.TabIndex = 16;
-            this.lbl_reset_mouse.Text = "陀螺仪归中";
+            this.lbl_reset_mouse.Text = Language.Get("T0076");
             this.lbl_reset_mouse.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // btn_reset_mouse
@@ -257,7 +257,7 @@ namespace BetterJoyForCemu {
             this.lbl_activate_gyro.Name = "lbl_activate_gyro";
             this.lbl_activate_gyro.Size = new System.Drawing.Size(71, 13);
             this.lbl_activate_gyro.TabIndex = 17;
-            this.lbl_activate_gyro.Text = "启用陀螺仪";
+            this.lbl_activate_gyro.Text = Language.Get("T0077");
             this.lbl_activate_gyro.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // btn_active_gyro
@@ -275,7 +275,7 @@ namespace BetterJoyForCemu {
             this.lbl_shake.Name = "lbl_shake";
             this.lbl_shake.Size = new System.Drawing.Size(87, 13);
             this.lbl_shake.TabIndex = 20;
-            this.lbl_shake.Text = "摇晃输入";
+            this.lbl_shake.Text = Language.Get("T0078");
             this.lbl_shake.TextAlign = System.Drawing.ContentAlignment.TopCenter;
             // 
             // splitButton1
@@ -316,7 +316,7 @@ namespace BetterJoyForCemu {
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "Reassign";
-            this.Text = "特殊按键映射";
+            this.Text = Language.Get("T0079");
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Reassign_FormClosing);
             this.Load += new System.EventHandler(this.Reassign_Load);
             this.ResumeLayout(false);
