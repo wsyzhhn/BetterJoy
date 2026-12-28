@@ -30,8 +30,22 @@ jobs:
       - name: Install .NET Framework 4.6.1 reference assemblies
         run: nuget install Microsoft.NETFramework.ReferenceAssemblies.net461 -Version 1.0.3 -OutputDirectory packages
 
+      - name: Verify .NET Framework reference assemblies
+        shell: pwsh
+        run: |
+          $referenceRoot = Join-Path $env:GITHUB_WORKSPACE "packages/Microsoft.NETFramework.ReferenceAssemblies.net461.1.0.3/build"
+          $referenceFolder = Join-Path $referenceRoot ".NETFramework/v4.6.1"
+          if (!(Test-Path "$referenceFolder/mscorlib.dll")) {
+            Get-ChildItem (Join-Path $env:GITHUB_WORKSPACE "packages/Microsoft.NETFramework.ReferenceAssemblies.net461.1.0.3") -Recurse | Select-Object FullName
+            throw "The .NET Framework 4.6.1 reference assemblies were not found at $referenceFolder"
+          }
+          Write-Host "Reference assemblies found: $referenceFolder"
+          "TARGET_FRAMEWORK_ROOT=$referenceRoot" | Out-File -FilePath $env:GITHUB_ENV -Append
+
       - name: Build Release x64
-        run: msbuild BetterJoy.sln /m /t:Rebuild /p:Configuration=Release /p:Platform=x64 /p:RestorePackages=false /p:TargetFrameworkRootPath=packages/Microsoft.NETFramework.ReferenceAssemblies.net461.1.0.3/build/
+        shell: pwsh
+        run: |
+          msbuild BetterJoy.sln /m /t:Rebuild /p:Configuration=Release /p:Platform=x64 /p:RestorePackages=false "/p:TargetFrameworkRootPath=$env:TARGET_FRAMEWORK_ROOT"
 
       - name: Verify build output
         shell: pwsh
