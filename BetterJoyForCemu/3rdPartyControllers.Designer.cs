@@ -90,7 +90,7 @@
             this.group_props.Size = new System.Drawing.Size(150, 81);
             this.group_props.TabIndex = 4;
             this.group_props.TabStop = false;
-            this.group_props.Text = "控制器设置";
+            this.group_props.Text = "设置";
             // 
             // label2
             // 
@@ -99,7 +99,7 @@
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(31, 13);
             this.label2.TabIndex = 1;
-            this.label2.Text = "控制器类型";
+            this.label2.Text = "类型";
             // 
             // chooseType
             // 
@@ -137,7 +137,7 @@
             this.lbl_all.Name = "lbl_all";
             this.lbl_all.Size = new System.Drawing.Size(60, 13);
             this.lbl_all.TabIndex = 7;
-            this.lbl_all.Text = "可用设备";
+            this.lbl_all.Text = "所有设备";
             // 
             // label1
             // 
@@ -146,7 +146,7 @@
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(91, 13);
             this.label1.TabIndex = 8;
-            this.label1.Text = "已添加控制器";
+            this.label1.Text = "已添加手柄";
             // 
             // btn_refresh
             // 
@@ -178,7 +178,7 @@
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "_3rdPartyControllers";
-            this.Text = "添加其他控制器";
+            this.Text = "添加第三方手柄";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this._3rdPartyControllers_FormClosing);
             this.group_props.ResumeLayout(false);
             this.group_props.PerformLayout();
