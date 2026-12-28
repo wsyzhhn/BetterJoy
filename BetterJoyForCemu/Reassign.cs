@@ -33,7 +33,7 @@ namespace BetterJoyForCemu {
                 c.Tag = c.Name.Substring(4);
                 GetPrettyName(c);
 
-                tip_reassign.SetToolTip(c, "左键：按下后检测输入。\r\n中键：恢复默认设置。\r\n右键：显示更多选项。");
+                tip_reassign.SetToolTip(c, Language.Get("T0080"));
                 c.MouseDown += Remap;
                 c.Menu = menu_joy_buttons;
                 c.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
@@ -43,26 +43,26 @@ namespace BetterJoyForCemu {
 
         private static string GetJoyconButtonDisplayName(int value) {
             switch ((Joycon.Button)value) {
-                case Joycon.Button.DPAD_DOWN: return "方向键下";
-                case Joycon.Button.DPAD_RIGHT: return "方向键右";
-                case Joycon.Button.DPAD_LEFT: return "方向键左";
-                case Joycon.Button.DPAD_UP: return "方向键上";
-                case Joycon.Button.SL: return "SL 键";
-                case Joycon.Button.SR: return "SR 键";
-                case Joycon.Button.MINUS: return "减号键";
-                case Joycon.Button.HOME: return "主页键";
-                case Joycon.Button.PLUS: return "加号键";
-                case Joycon.Button.CAPTURE: return "截图键";
-                case Joycon.Button.STICK: return "左摇杆按键";
-                case Joycon.Button.SHOULDER_1: return "肩键 1";
-                case Joycon.Button.SHOULDER_2: return "肩键 2";
-                case Joycon.Button.B: return "B 键";
-                case Joycon.Button.A: return "A 键";
-                case Joycon.Button.Y: return "Y 键";
-                case Joycon.Button.X: return "X 键";
-                case Joycon.Button.STICK2: return "右摇杆按键";
-                case Joycon.Button.SHOULDER2_1: return "肩键 3";
-                case Joycon.Button.SHOULDER2_2: return "肩键 4";
+                case Joycon.Button.DPAD_DOWN: return Language.Get("T0081");
+                case Joycon.Button.DPAD_RIGHT: return Language.Get("T0082");
+                case Joycon.Button.DPAD_LEFT: return Language.Get("T0083");
+                case Joycon.Button.DPAD_UP: return Language.Get("T0084");
+                case Joycon.Button.SL: return Language.Get("T0085");
+                case Joycon.Button.SR: return Language.Get("T0086");
+                case Joycon.Button.MINUS: return Language.Get("T0087");
+                case Joycon.Button.HOME: return Language.Get("T0070");
+                case Joycon.Button.PLUS: return Language.Get("T0088");
+                case Joycon.Button.CAPTURE: return Language.Get("T0069");
+                case Joycon.Button.STICK: return Language.Get("T0089");
+                case Joycon.Button.SHOULDER_1: return Language.Get("T0090");
+                case Joycon.Button.SHOULDER_2: return Language.Get("T0091");
+                case Joycon.Button.B: return Language.Get("T0092");
+                case Joycon.Button.A: return Language.Get("T0093");
+                case Joycon.Button.Y: return Language.Get("T0094");
+                case Joycon.Button.X: return Language.Get("T0095");
+                case Joycon.Button.STICK2: return Language.Get("T0096");
+                case Joycon.Button.SHOULDER2_1: return Language.Get("T0097");
+                case Joycon.Button.SHOULDER2_2: return Language.Get("T0098");
                 default: return Enum.GetName(typeof(Joycon.Button), value);
             }
         }
@@ -136,7 +136,7 @@ namespace BetterJoyForCemu {
             switch (val = Config.Value((string)c.Tag)) {
                 case "0":
                     if (c == btn_home)
-                        c.Text = "引导键";
+                        c.Text = Language.Get("T0099");
                     else
                         c.Text = "";
                     break;
