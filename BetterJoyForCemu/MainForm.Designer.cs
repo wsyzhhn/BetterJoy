@@ -58,7 +58,7 @@
             // 
             // console
             // 
-            this.console.Location = new System.Drawing.Point(12, 132);
+            this.console.Location = new System.Drawing.Point(12, 157);
             this.console.Multiline = true;
             this.console.Name = "console";
             this.console.ReadOnly = true;
@@ -94,7 +94,7 @@
             // version_lbl
             // 
             this.version_lbl.AutoSize = true;
-            this.version_lbl.Location = new System.Drawing.Point(246, 239);
+            this.version_lbl.Location = new System.Drawing.Point(246, 264);
             this.version_lbl.Name = "version_lbl";
             this.version_lbl.Size = new System.Drawing.Size(28, 13);
             this.version_lbl.TabIndex = 2;
@@ -105,7 +105,7 @@
             this.passiveScanBox.AutoSize = true;
             this.passiveScanBox.Checked = true;
             this.passiveScanBox.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.passiveScanBox.Location = new System.Drawing.Point(12, 238);
+            this.passiveScanBox.Location = new System.Drawing.Point(12, 263);
             this.passiveScanBox.Name = "passiveScanBox";
             this.passiveScanBox.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.passiveScanBox.Size = new System.Drawing.Size(91, 17);
@@ -221,7 +221,7 @@
             this.foldLbl.Location = new System.Drawing.Point(274, 20);
             this.foldLbl.Margin = new System.Windows.Forms.Padding(3, 0, 0, 0);
             this.foldLbl.Name = "foldLbl";
-            this.foldLbl.Size = new System.Drawing.Size(13, 231);
+            this.foldLbl.Size = new System.Drawing.Size(13, 256);
             this.foldLbl.TabIndex = 12;
             this.foldLbl.Text = ">";
             this.foldLbl.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -231,7 +231,7 @@
             // startInTrayBox
             // 
             this.startInTrayBox.AutoSize = true;
-            this.startInTrayBox.Location = new System.Drawing.Point(107, 238);
+            this.startInTrayBox.Location = new System.Drawing.Point(107, 263);
             this.startInTrayBox.Name = "startInTrayBox";
             this.startInTrayBox.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.startInTrayBox.Size = new System.Drawing.Size(83, 17);
@@ -242,7 +242,7 @@
             // 
             // btn_open3rdP
             // 
-            this.btn_open3rdP.Location = new System.Drawing.Point(93, 112);
+            this.btn_open3rdP.Location = new System.Drawing.Point(93, 127);
             this.btn_open3rdP.Name = "btn_open3rdP";
             this.btn_open3rdP.Size = new System.Drawing.Size(86, 25);
             this.btn_open3rdP.TabIndex = 7;
@@ -257,7 +257,7 @@
             this.groupBox1.Margin = new System.Windows.Forms.Padding(2);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Padding = new System.Windows.Forms.Padding(2);
-            this.groupBox1.Size = new System.Drawing.Size(304, 242);
+            this.groupBox1.Size = new System.Drawing.Size(304, 226);
             this.groupBox1.TabIndex = 9;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = Language.Get("T0007");
@@ -275,7 +275,7 @@
             this.settingsTable.Name = "settingsTable";
             this.settingsTable.RowCount = 1;
             this.settingsTable.RowStyles.Add(new System.Windows.Forms.RowStyle());
-            this.settingsTable.Size = new System.Drawing.Size(300, 219);
+            this.settingsTable.Size = new System.Drawing.Size(300, 203);
             this.settingsTable.TabIndex = 1;
             // 
             // rightPanel
@@ -304,7 +304,7 @@
             // 
             // AutoCalibrate
             // 
-            this.AutoCalibrate.Location = new System.Drawing.Point(203, 112);
+            this.AutoCalibrate.Location = new System.Drawing.Point(203, 127);
             this.AutoCalibrate.Name = "AutoCalibrate";
             this.AutoCalibrate.Size = new System.Drawing.Size(71, 25);
             this.AutoCalibrate.TabIndex = 8;
@@ -314,7 +314,7 @@
             // 
             // btn_reassign_open
             // 
-            this.btn_reassign_open.Location = new System.Drawing.Point(12, 112);
+            this.btn_reassign_open.Location = new System.Drawing.Point(12, 127);
             this.btn_reassign_open.Name = "btn_reassign_open";
             this.btn_reassign_open.Size = new System.Drawing.Size(75, 25);
             this.btn_reassign_open.TabIndex = 13;
