@@ -1,4 +1,5 @@
 name: Build BetterJoy (Windows x64)
+# Retry CI after correcting the reference-assembly path
 
 on:
   workflow_dispatch:
