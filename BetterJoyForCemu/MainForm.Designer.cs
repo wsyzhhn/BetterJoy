@@ -58,12 +58,12 @@
             // 
             // console
             // 
-            this.console.Location = new System.Drawing.Point(12, 157);
+            this.console.Location = new System.Drawing.Point(12, 167);
             this.console.Multiline = true;
             this.console.Name = "console";
             this.console.ReadOnly = true;
             this.console.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.console.Size = new System.Drawing.Size(262, 100);
+            this.console.Size = new System.Drawing.Size(262, 71);
             this.console.TabIndex = 2;
             // 
             // notifyIcon
@@ -94,7 +94,7 @@
             // version_lbl
             // 
             this.version_lbl.AutoSize = true;
-            this.version_lbl.Location = new System.Drawing.Point(246, 264);
+            this.version_lbl.Location = new System.Drawing.Point(246, 261);
             this.version_lbl.Name = "version_lbl";
             this.version_lbl.Size = new System.Drawing.Size(28, 13);
             this.version_lbl.TabIndex = 2;
@@ -105,7 +105,7 @@
             this.passiveScanBox.AutoSize = true;
             this.passiveScanBox.Checked = true;
             this.passiveScanBox.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.passiveScanBox.Location = new System.Drawing.Point(12, 263);
+            this.passiveScanBox.Location = new System.Drawing.Point(12, 257);
             this.passiveScanBox.Name = "passiveScanBox";
             this.passiveScanBox.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.passiveScanBox.Size = new System.Drawing.Size(91, 17);
@@ -126,7 +126,7 @@
             this.conCntrls.Controls.Add(this.con1);
             this.conCntrls.Location = new System.Drawing.Point(12, 12);
             this.conCntrls.Name = "conCntrls";
-            this.conCntrls.Size = new System.Drawing.Size(262, 105);
+            this.conCntrls.Size = new System.Drawing.Size(262, 120);
             this.conCntrls.TabIndex = 0;
             this.conCntrls.TabStop = false;
             this.conCntrls.Text = Language.Get("T0004");
@@ -231,7 +231,7 @@
             // startInTrayBox
             // 
             this.startInTrayBox.AutoSize = true;
-            this.startInTrayBox.Location = new System.Drawing.Point(107, 263);
+            this.startInTrayBox.Location = new System.Drawing.Point(107, 257);
             this.startInTrayBox.Name = "startInTrayBox";
             this.startInTrayBox.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             this.startInTrayBox.Size = new System.Drawing.Size(83, 17);
@@ -242,7 +242,7 @@
             // 
             // btn_open3rdP
             // 
-            this.btn_open3rdP.Location = new System.Drawing.Point(93, 127);
+            this.btn_open3rdP.Location = new System.Drawing.Point(93, 137);
             this.btn_open3rdP.Name = "btn_open3rdP";
             this.btn_open3rdP.Size = new System.Drawing.Size(86, 25);
             this.btn_open3rdP.TabIndex = 7;
@@ -304,7 +304,7 @@
             // 
             // AutoCalibrate
             // 
-            this.AutoCalibrate.Location = new System.Drawing.Point(203, 127);
+            this.AutoCalibrate.Location = new System.Drawing.Point(203, 137);
             this.AutoCalibrate.Name = "AutoCalibrate";
             this.AutoCalibrate.Size = new System.Drawing.Size(71, 25);
             this.AutoCalibrate.TabIndex = 8;
@@ -314,7 +314,7 @@
             // 
             // btn_reassign_open
             // 
-            this.btn_reassign_open.Location = new System.Drawing.Point(12, 127);
+            this.btn_reassign_open.Location = new System.Drawing.Point(12, 137);
             this.btn_reassign_open.Name = "btn_reassign_open";
             this.btn_reassign_open.Size = new System.Drawing.Size(75, 25);
             this.btn_reassign_open.TabIndex = 13;
